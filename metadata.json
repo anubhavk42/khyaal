@@ -1,0 +1,6 @@
+{
+  "name": "Khyaal",
+  "description": "Family eldercare coordination app for Indian families managing parents' health together.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
