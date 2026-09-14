@@ -93,6 +93,22 @@ app/src/main/java/com/example/
 └── worker/                 # The medication reminder background job
 ```
 
+## The trade-off
+
+The hard choice was shipping a real, working single-device version now instead of waiting to build the shared backend first. The alternative rejected: hold the whole app back until Firebase-backed real-time sync was in place, so every family member's phone stays in sync from day one.
+
+What that cost: right now, the "Family Circle" — different members, different roles — is real and stored properly, but it doesn't actually sync between different people's phones yet. That undercuts the core premise ("one shared record, not five separate conversations") until sync is built. The data model is already structured to support it; it just isn't connected. Shipping the single-device version first was a bet that a working, well-designed app was worth more to build and test against than a half-finished multi-device one.
+
+## How I would measure it
+
+**North star: % of missed doses that get a family response within 2 hours.** The whole point of a shared timeline is that a missed dose doesn't just sit unnoticed — someone in the family circle sees it and does something. If that response time is slow or nobody reacts, the coordination premise isn't actually working, no matter how complete the feature list looks.
+
+Supporting metrics:
+
+- **% of family members who open the app at least once a week** — tests whether this is genuinely a *shared* tool, not just something the primary caregiver uses alone.
+- **% of prescriptions successfully read by the AI scanner without falling back to manual entry** — a direct proxy for whether the camera-first logging is actually reducing friction, or just adding a failed attempt before typing anyway.
+- **Weekly Digest open rate** — the feature built specifically for a distant sibling "checking in without having to ask" — if it's not being opened, that user need isn't actually being met.
+
 ## What this is — and isn't — built for, right now
 
 Being upfront about this, since it matters:
