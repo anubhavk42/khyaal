@@ -5,6 +5,8 @@
 
 *ख्याल — Hindi for "care" or "looking after."*
 
+**▶️ [Try the live demo](https://appetize.io/app/b_smpbvr2bevx6tv7pso7qqy4nue)** — run the app in your browser, no install needed.
+
 </div>
 
 ## Screenshots
