@@ -9,6 +9,10 @@
 
 </div>
 
+## Demo
+
+https://github.com/user-attachments/assets/09145aba-877c-48b8-8129-d7d56aa3d502
+
 ## Screenshots
 
 <table>
