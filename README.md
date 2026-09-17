@@ -13,28 +13,6 @@
 
 https://github.com/user-attachments/assets/09145aba-877c-48b8-8129-d7d56aa3d502
 
-## Screenshots
-
-<table>
-<tr>
-<td align="center" width="33%"><img src="screenshots/onboarding_1_one_place.jpeg" width="220"/><br/><sub>Onboarding: one place for parents' care</sub></td>
-<td align="center" width="33%"><img src="screenshots/onboarding_2_never_miss_dose.jpeg" width="220"/><br/><sub>Onboarding: never miss a dose</sub></td>
-<td align="center" width="33%"><img src="screenshots/onboarding_3_everyone_sees.jpeg" width="220"/><br/><sub>Onboarding: everyone sees the same picture</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/family_circle_setup.jpeg" width="220"/><br/><sub>Family Circle setup</sub></td>
-<td align="center"><img src="screenshots/home_dashboard.jpeg" width="220"/><br/><sub>Home dashboard</sub></td>
-<td align="center"><img src="screenshots/family_timeline.jpeg" width="220"/><br/><sub>Family Care Timeline</sub></td>
-</tr>
-<tr>
-<td align="center"><img src="screenshots/doctors_and_visits.jpeg" width="220"/><br/><sub>Doctors & Visits</sub></td>
-<td align="center"><img src="screenshots/emergency_id_card.jpeg" width="220"/><br/><sub>Medical Emergency ID</sub></td>
-<td align="center"><img src="screenshots/weekly_digest_dark.jpeg" width="220"/><br/><sub>Weekly Care Digest (dark theme)</sub></td>
-</tr>
-</table>
-
----
-
 ## What problem is this solving?
 
 Most Indian families look after their aging parents together — but without any real system for it. One sibling knows the medicine schedule, another remembers the doctor's last advice, and nobody has the full picture. Things get missed: a dose, a follow-up, a warning sign. It's not that nobody cares — it's that there's no shared place to keep track of any of it.
